@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**hendrysentomo/hendrysentomo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My Name 
 
-Here are some ideas to get you started:
+is 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hendry Sentomo
+Individu dengan kemampuan analitis yang kuat, perhatian tinggi terhadap detail, serta kemampuan untuk mengelola informasi secara efektif. Berfokus pada pencapaian hasil yang terukur dan peningkatan proses kerja.
+
+My skil :
+
+Power BI
+Phyton
+Excel
